@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset (download via Kaggle API — see README)
+data/
+
+# Kaggle credentials
+kaggle.json
+
+# # Generated model artefacts (reproduced by running the notebook)
+# models/saved_model/
+# models/tflite/
+# models/tfjs_model/
+
+# Submission archive
+submission.zip
+
+# OS
+.DS_Store
+Thumbs.db
